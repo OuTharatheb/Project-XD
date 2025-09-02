@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centered Login</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #add8e6;
+    }
+
+    .login-container {
+      background: rgba(0, 0, 0, 0.2);
+      padding: 40px 30px;
+      border-radius: 15px;
+      text-align: center;
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .neon-text {
+      font-size: 2.5rem;
+      color: #1a2a6c;
+      margin-bottom: 30px;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 10px;
+      background-color: #fff;
+      color: black; 
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 15px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      background-color:blue;
+      color: #fff;
+    }
+
+    .signup-text {
+      margin-top: 15px;
+      color: rgb(241, 241, 241);
+    }
+
+    .signup-text a {
+      color: rgb(0, 8, 236);
+      text-decoration: none;
+    }
+    .btn{
+        color: #fff;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h1 class="neon-text">Login</h1>
+    <form>
+      <input type="text" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit"><a href="index.html" class="btn">Sign In</a></button>
+    </form>
+    <p class="signup-text">Don't have an account? </p>
+    <a href="signup.html">Sign up</a>
+  </div>
+</body>
+</html>

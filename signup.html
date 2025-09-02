@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: lightblue;
+    }
+
+    .signup-container {
+      background: rgba(0, 0, 0, 0.2);
+      padding: 40px 30px;
+      border-radius: 15px;
+      text-align: center;
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .neon-text {
+      font-size: 2.5rem;
+      color: #1a2a6c;
+      margin-bottom: 30px;
+    }
+
+    .signup-container input {
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 10px;
+      background-color: #fff;
+      color: black;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .signup-container button {
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 15px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      background-color: blue;
+      color: #fff;
+    }
+
+    .signup-container button:hover {
+      background-color: darkblue;
+    }
+
+    .signup-text {
+      margin-top: 15px;
+      color: rgb(241, 241, 241);
+    }
+
+    .signup-text a {
+      color: rgb(0, 8, 236);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="signup-container">
+    <h1 class="neon-text">Sign Up</h1>
+    <form action="index.html" method="get">
+      <input type="text" placeholder="Enter your name" name="name" required>
+      <input type="email" placeholder="Email" name="email" required>
+      <input type="password" placeholder="Password" name="password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+    <p class="signup-text">Already have an account? <a href="login.html">Log in</a></p>
+  </div>
+</body>
+</html>
